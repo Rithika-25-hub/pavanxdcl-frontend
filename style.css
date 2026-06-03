@@ -1,0 +1,212 @@
+*{
+    background-color:#121010;
+    font-family: 'Inter', sans-serif;
+}
+
+header .head{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    justify-content: space-around;
+    align-items: center;
+    gap:30px;
+    font-family: 'Inter', sans-serif;
+}
+.logo{
+    margin-right:300px ;
+}
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap:23px;
+}
+.navbar .nav1{
+    text-decoration: none;
+    color:rgb(196, 206, 214)
+}
+.nav1:hover{
+    color: #d6a349;
+}
+.navbar .nav2{
+    text-decoration: none;
+    color:rgb(196, 206, 214)
+}
+.nav2:hover{
+    color: #d6a349;
+}
+.navbar .nav3{
+    text-decoration: none;
+    color:rgb(196, 206, 214)
+}
+.nav3:hover{
+    color: #d6a349;
+}
+.navbar .nav4{
+    text-decoration: none;
+    color:rgb(196, 206, 214)
+}
+.nav4:hover{
+    color: #d6a349;
+}
+hr{
+    color:rgb(110, 116, 120);
+}
+.btn1 p{
+    border:1px solid green;
+    width:25%;
+    margin-left: 550px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 20px;
+    color:#d6a349;
+}
+main h1{
+    margin-top: 40px;
+    font-size: 110px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+main .para{
+    margin-top: -40px;
+    font-size: 20px;
+    text-align: center;
+}
+main .ach{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: auto;
+}
+main .ach1 a{
+    text-decoration: none;
+    border:1px solid black;
+    padding:15px;
+    border-radius: 25px;
+    background-color: #efa525;
+}
+main .ach2 a{
+    text-decoration: none;
+    border:1px solid black;
+    padding:15px;
+    border-radius: 25px;
+    background-color: #efa525;
+}
+.ach1:hover{
+     text-shadow: 5px 2px 5px #f4ea83;
+}
+.ach2:hover{
+     box-shadow: 5px 2px 5px #f4ea83;
+}
+main .num {
+    margin-top:100px ;
+    margin-left: 390px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 80px;
+}
+
+main .head1{
+    color:#efa525;
+    padding: 22px;
+    font-size: 30px;
+    font-weight: bold;
+}
+main .para1{
+    color:rgb(153, 157, 160)
+}
+main .head2{
+    color:#efa525;
+    padding: 25px;
+    font-size: 30px;
+    font-weight: bold;
+}
+main .para2{
+    color:rgb(153, 157, 160)
+}
+main .head3{
+    color:#efa525;
+    padding: 19px;
+    font-size: 30px;
+    font-weight: bold;
+}
+main .para3{
+    color:rgb(153, 157, 160)
+}
+main .head4{
+    color:#efa525;
+    padding: 9px;
+    font-size: 30px;
+    font-weight: bold;
+}
+main .para4{
+    color:rgb(153, 157, 160)
+}
+footer .what .cont{
+    border:1px solid black;
+    width:50%;
+    border-radius: 30px;
+    text-align: center;
+    margin-left:400px ;
+    margin-top: 180px;
+    padding:10px;
+}
+footer .what .cont{
+    padding:20px;
+}
+footer .what .btn2{
+    border:1px solid black;
+    width: 40%;
+    margin-left: 230px;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    background-color: #efa525;
+}
+footer .what .cont h3{
+    font-weight: bold;
+    font-size:29px ;
+}
+footer .what .cont .nbtn{
+    color:rgb(211, 225, 236);
+    font-size: 18px;
+}
+footer .what .cont .btn2 a{
+    color:black;
+    text-decoration: none;
+    background-color: #efa525;
+    
+}
+footer .foot{
+    
+    margin-left: 180px;
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+}
+footer .foot .fach{
+    color:rgb(211, 225, 236);
+    font-size: 13px;
+}
+footer .foot .foota{
+    margin-right: 190px;
+    margin-left: 10px;
+}
+footer .foot .foota .a1{
+    margin-right: 25px;
+    text-decoration: none;
+    color:aliceblue;
+}
+footer .foot .foota .a2{
+    margin-right: 25px;
+    text-decoration: none;
+    color:aliceblue;
+}
+footer .foot .foota .a3{
+    margin-right: 25px;
+    text-decoration: none;
+    color:aliceblue;
+}
+footer .foot .foota .a4{
+    margin-right: 25px;
+    text-decoration: none;
+    color:aliceblue;
+}

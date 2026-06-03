@@ -1,0 +1,212 @@
+*{
+    background-color: rgb(23, 6, 40);
+}
+.head{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1px;
+    align-items: center;
+    border-bottom: 1px solid rgb(51, 49, 49);
+}
+
+.logo a{
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.head .dsa{
+    border:0.5px solid #9646db;
+    height: 15%;
+    width: 7%;
+    border-radius: 20px;
+    text-align: center;
+    margin-right: 60px;
+    margin-top: -10px;
+    align-items: center;
+    color:#9646db; 
+    padding: 4px;
+}
+.head .dsa p{
+    font-size: 12px;
+}
+.btn1 .blink{
+    color:rgb(49, 201, 206);
+    font-size: 70px;
+    animation:blink 2s infinite;
+    align-items: center;
+}
+.btn1 #height {
+    border: 1px solid rgb(49, 201, 206);
+    width: 920px;
+    color: rgb(49, 201, 206);
+    text-align: center;
+    display: inline;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left:50px;
+    padding-right:50px;
+    margin-left: 615px;
+    margin-top: 140px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+}
+@keyframes blink {
+    0%, 50%{
+        opacity:1;
+    }
+    50%, 100%{
+        opacity:0.5;
+    }
+}
+.mast h1{
+    font-family: 'Sora', sans-serif;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 100px;
+    padding-left: 80px;
+}
+.para1{
+    text-align: center;
+    padding-left: 80px;
+    font-family: "Oswald", sans-serif;
+    color:#eee;
+}
+.btn2 button{
+    background-color: #9646db;
+    border: none;
+    margin-top: 20px;
+    margin-left:630px;
+    width:23%;
+    padding: 10px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 15px;
+    color: #eee;
+}
+button:hover{
+    width: 25%;
+    box-shadow: 2px 2px #eee;
+
+}
+.btn2 p{
+    font-family: "Oswald", sans-serif;
+    color: #eee;
+    font-size: 12px;
+    margin-left: 715px;
+}
+.box{
+    font-family: "Oswald", sans-serif;
+    margin-top: 90px;
+    display: flex;
+    margin-left: 500px;
+    margin-right: 450px;
+    justify-content: center;
+}
+.div1{
+     border: 1px solid #eee;
+     width: 120%;
+     height: 100%;
+     text-align: center;
+     padding: 20px;
+     color:#eee;
+     border-top-left-radius: 20px;
+     border-bottom-left-radius: 20px;
+}
+.div1:hover{
+    border-color:#9646db;
+}
+.div2{
+     border: 1px solid #eee;
+     width: 120%;
+     height: 80%;
+     text-align: center;
+     padding: 19px;
+     color:#eee
+}
+.div2:hover{
+    border-color:#9646db;
+}
+.div3{
+     border: 1px solid #eee;
+     width: 120%;
+     height: 100%;
+     text-align: center;
+     padding: 19px;
+     color:#eee;
+     margin-bottom: 80px;
+     border-top-right-radius: 20px;
+     border-bottom-right-radius: 20px;
+}
+.div3:hover{
+    border-color:#9646db;
+}
+#hund1{
+    font-size: 30px;
+    font-weight: 800;
+}
+.in h1{
+    font-weight: bold;
+    font-family: "Oswald", sans-serif;
+    padding-left: 440px;
+    color: #eee;
+    font-family: 'Courier New', Courier, monospace;
+}
+.in p{
+    font-family: "Oswald", sans-serif;
+    margin-top: -10px;
+    padding-left: 440px;
+    color: #eee;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 70px;
+}
+.div10{
+    display: flex;
+    row-gap: 20px;
+    column-gap: 10px;
+    margin-left: 220px;
+    margin-right: 220px;
+}
+.div1 h3{
+    font-family: monospace;
+    padding: auto;
+}
+h3:hover{
+    padding: 5px;
+}
+.div2 h3{
+    font-family: monospace;
+}
+.div3 h3{
+    font-family: monospace;
+}
+.div20{
+    display: flex;
+    row-gap: 20px;
+    column-gap: 10px;
+    margin-left: 220px;
+    margin-right: 220px;
+    margin-top: 10px;
+}
+.div30{
+    display: flex;
+    row-gap: 20px;
+    column-gap: 10px;
+    margin-left: 220px;
+    margin-right: 220px;
+    margin-top: 10px;
+    margin-bottom: 80px;
+}
+.bor{
+    border-bottom: 1px solid rgb(51, 49, 49);
+}
+.foot{
+    margin-left: 520px;
+    font-family: "Oswald", sans-serif;
+    font-size: 14px;
+    color: #eee;
+}
